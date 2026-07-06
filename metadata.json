@@ -1,0 +1,6 @@
+{
+  "name": "Matiur App Studio",
+  "description": "We Build Powerful Android Apps, AI Apps and Modern Websites. Premium app development agency by Md Matiur Rahman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
